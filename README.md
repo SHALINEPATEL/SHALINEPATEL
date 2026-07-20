@@ -3,11 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shalinepatel&label=Profile%20views&color=0e75b6&style=flat" alt="shalinepatel" /> </p>
 
-- 🌱 I’m currently learning **MERN Stack**
+- 🌱 I’m currently learning **Java**
 
 - 👨‍💻 All of my projects are available at [https://github.com/SHALINEPATEL](https://github.com/SHALINEPATEL)
 
-- 💬 Ask me about **Javascript, Python**
+- 💬 Ask me about **Javascript, Python, Java**
 
 - 📫 How to reach me **shalinipatel2025@gmail.com**
 
