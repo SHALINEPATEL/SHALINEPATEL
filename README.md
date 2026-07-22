@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/SHALINEPATEL](https://github.com/SHALINEPATEL)
 
-- 💬 Ask me about **Javascript, Python, Java**
+- 💬 Ask me about **Javascript, Python, Java **
 
 - 📫 How to reach me **shalinipatel2025@gmail.com**
 
